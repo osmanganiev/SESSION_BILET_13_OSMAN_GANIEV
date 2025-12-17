@@ -1,0 +1,11 @@
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\bin\Debug\net7.0\ClassLibrary1.deps.json
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\bin\Debug\net7.0\ClassLibrary1.dll
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\bin\Debug\net7.0\ClassLibrary1.pdb
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ClassLibrary1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ClassLibrary1.AssemblyInfoInputs.cache
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ClassLibrary1.AssemblyInfo.cs
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ClassLibrary1.csproj.CoreCompileInputs.cache
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ClassLibrary1.dll
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\refint\ClassLibrary1.dll
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ClassLibrary1.pdb
+C:\Users\Huawei\Desktop\C#\ClassLibrary1\ClassLibrary1\obj\Debug\net7.0\ref\ClassLibrary1.dll
